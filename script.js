@@ -1,7 +1,7 @@
 const API_URL = "https://api-inference.huggingface.co/models/google/flan-t5-base";
 
 // 🔑 PUT YOUR FREE API KEY HERE
-const API_KEY = "YOUR_HUGGINGFACE_API_KEY";
+const API_KEY = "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";
 
 const crisisKeywords = [
     "suicide", "kill myself", "hurt myself",
